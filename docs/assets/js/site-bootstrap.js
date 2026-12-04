@@ -895,6 +895,15 @@ window.SOLAR_BOOTSTRAP = {
     "available": true,
     "daily": [
       {
+        "average_temperature_f": 48.75,
+        "date": "2026-11-30",
+        "export_kwh": 5.277,
+        "import_kwh": 21.680999999999997,
+        "net_export_kwh": -16.403999999999996,
+        "running_m01_kwh": 2246.523499999999,
+        "running_m02_kwh": 3529.2990000000004
+      },
+      {
         "average_temperature_f": 47.375,
         "date": "2026-11-29",
         "export_kwh": 12.165000000000001,
@@ -1997,170 +2006,170 @@ window.SOLAR_BOOTSTRAP = {
       {
         "export_kwh": 0.0,
         "hour": 0,
-        "import_kwh": 105.68900000000002,
+        "import_kwh": 106.17700000000002,
         "label": "12 AM",
-        "net_export_kwh": -105.68900000000002
+        "net_export_kwh": -106.17700000000002
       },
       {
         "export_kwh": 0.0,
         "hour": 1,
-        "import_kwh": 90.17499999999997,
+        "import_kwh": 90.62099999999997,
         "label": "1 AM",
-        "net_export_kwh": -90.17499999999997
+        "net_export_kwh": -90.62099999999997
       },
       {
         "export_kwh": 0.0,
         "hour": 2,
-        "import_kwh": 73.07899999999998,
+        "import_kwh": 73.45599999999997,
         "label": "2 AM",
-        "net_export_kwh": -73.07899999999998
+        "net_export_kwh": -73.45599999999997
       },
       {
         "export_kwh": 0.0,
         "hour": 3,
-        "import_kwh": 65.81400000000002,
+        "import_kwh": 66.28900000000002,
         "label": "3 AM",
-        "net_export_kwh": -65.81400000000002
+        "net_export_kwh": -66.28900000000002
       },
       {
         "export_kwh": 0.0,
         "hour": 4,
-        "import_kwh": 60.742,
+        "import_kwh": 61.132,
         "label": "4 AM",
-        "net_export_kwh": -60.742
+        "net_export_kwh": -61.132
       },
       {
         "export_kwh": 0.0,
         "hour": 5,
-        "import_kwh": 58.50800000000001,
+        "import_kwh": 58.86300000000001,
         "label": "5 AM",
-        "net_export_kwh": -58.50800000000001
+        "net_export_kwh": -58.86300000000001
       },
       {
         "export_kwh": 0.096,
         "hour": 6,
-        "import_kwh": 65.145,
+        "import_kwh": 65.49199999999999,
         "label": "6 AM",
-        "net_export_kwh": -65.04899999999999
+        "net_export_kwh": -65.39599999999999
       },
       {
         "export_kwh": 4.767999999999999,
         "hour": 7,
-        "import_kwh": 89.50099999999996,
+        "import_kwh": 90.49299999999997,
         "label": "7 AM",
-        "net_export_kwh": -84.73299999999996
+        "net_export_kwh": -85.72499999999997
       },
       {
         "export_kwh": 22.471,
         "hour": 8,
-        "import_kwh": 95.45200000000004,
+        "import_kwh": 97.42300000000004,
         "label": "8 AM",
-        "net_export_kwh": -72.98100000000004
+        "net_export_kwh": -74.95200000000004
       },
       {
-        "export_kwh": 92.06900000000009,
+        "export_kwh": 92.08600000000008,
         "hour": 9,
-        "import_kwh": 64.60150000000003,
+        "import_kwh": 65.84950000000003,
         "label": "9 AM",
-        "net_export_kwh": 27.467500000000058
+        "net_export_kwh": 26.23650000000005
       },
       {
-        "export_kwh": 400.38700000000006,
+        "export_kwh": 400.52200000000005,
         "hour": 10,
-        "import_kwh": 23.611,
+        "import_kwh": 24.301000000000002,
         "label": "10 AM",
-        "net_export_kwh": 376.77600000000007
+        "net_export_kwh": 376.22100000000006
       },
       {
-        "export_kwh": 523.8759999999999,
+        "export_kwh": 524.6349999999999,
         "hour": 11,
-        "import_kwh": 20.305000000000003,
+        "import_kwh": 20.499000000000002,
         "label": "11 AM",
-        "net_export_kwh": 503.57099999999986
+        "net_export_kwh": 504.13599999999985
       },
       {
-        "export_kwh": 661.1130000000003,
+        "export_kwh": 663.1820000000002,
         "hour": 12,
-        "import_kwh": 20.895999999999997,
+        "import_kwh": 21.005,
         "label": "12 PM",
-        "net_export_kwh": 640.2170000000003
+        "net_export_kwh": 642.1770000000002
       },
       {
-        "export_kwh": 615.496,
+        "export_kwh": 615.668,
         "hour": 13,
-        "import_kwh": 26.051,
+        "import_kwh": 26.294999999999998,
         "label": "1 PM",
-        "net_export_kwh": 589.4449999999999
+        "net_export_kwh": 589.373
       },
       {
-        "export_kwh": 512.4979999999999,
+        "export_kwh": 513.9509999999999,
         "hour": 14,
-        "import_kwh": 26.744999999999997,
+        "import_kwh": 26.769,
         "label": "2 PM",
-        "net_export_kwh": 485.75299999999993
+        "net_export_kwh": 487.1819999999999
       },
       {
-        "export_kwh": 372.29899999999986,
+        "export_kwh": 372.9709999999999,
         "hour": 15,
-        "import_kwh": 40.08299999999999,
+        "import_kwh": 40.17799999999999,
         "label": "3 PM",
-        "net_export_kwh": 332.2159999999999
+        "net_export_kwh": 332.7929999999999
       },
       {
         "export_kwh": 229.421,
         "hour": 16,
-        "import_kwh": 82.72000000000001,
+        "import_kwh": 85.10900000000001,
         "label": "4 PM",
-        "net_export_kwh": 146.70099999999996
+        "net_export_kwh": 144.31199999999998
       },
       {
         "export_kwh": 78.84099999999997,
         "hour": 17,
-        "import_kwh": 136.826,
+        "import_kwh": 140.469,
         "label": "5 PM",
-        "net_export_kwh": -57.98500000000003
+        "net_export_kwh": -61.62800000000003
       },
       {
         "export_kwh": 10.593000000000002,
         "hour": 18,
-        "import_kwh": 206.393,
+        "import_kwh": 208.797,
         "label": "6 PM",
-        "net_export_kwh": -195.8
+        "net_export_kwh": -198.204
       },
       {
         "export_kwh": 0.09400000000000001,
         "hour": 19,
-        "import_kwh": 215.493,
+        "import_kwh": 216.881,
         "label": "7 PM",
-        "net_export_kwh": -215.399
+        "net_export_kwh": -216.787
       },
       {
         "export_kwh": 0.0,
         "hour": 20,
-        "import_kwh": 197.3169999999999,
+        "import_kwh": 198.4079999999999,
         "label": "8 PM",
-        "net_export_kwh": -197.3169999999999
+        "net_export_kwh": -198.4079999999999
       },
       {
         "export_kwh": 0.0,
         "hour": 21,
-        "import_kwh": 169.88899999999998,
+        "import_kwh": 170.68999999999997,
         "label": "9 PM",
-        "net_export_kwh": -169.88899999999998
+        "net_export_kwh": -170.68999999999997
       },
       {
         "export_kwh": 0.0,
         "hour": 22,
-        "import_kwh": 152.72400000000005,
+        "import_kwh": 153.55500000000004,
         "label": "10 PM",
-        "net_export_kwh": -152.72400000000005
+        "net_export_kwh": -153.55500000000004
       },
       {
         "export_kwh": 0.0,
         "hour": 23,
-        "import_kwh": 137.083,
+        "import_kwh": 137.772,
         "label": "11 PM",
-        "net_export_kwh": -137.083
+        "net_export_kwh": -137.772
       }
     ],
     "monthly": [
@@ -2197,39 +2206,39 @@ window.SOLAR_BOOTSTRAP = {
         "net_export_kwh": 226.51199999999983
       },
       {
-        "days": 29,
-        "export_kwh": 292.6290000000001,
-        "import_kwh": 684.6689999999999,
+        "days": 30,
+        "export_kwh": 297.90600000000006,
+        "import_kwh": 706.3499999999999,
         "month": "November 2026",
         "month_key": "2026-11",
-        "net_export_kwh": -392.0399999999998
+        "net_export_kwh": -408.44399999999985
       }
     ],
-    "row_count": 2929,
-    "source_end": "2026-11-29",
+    "row_count": 2953,
+    "source_end": "2026-11-30",
     "source_name": "NYSEG_Daily_Usage_Data.csv",
     "source_start": "2026-07-31",
     "summary": {
-      "daytime_export_kwh": 3486.0,
-      "export_kwh": 3524.0220000000004,
-      "export_to_import_ratio": 1.5839422341132023,
-      "import_kwh": 2224.842499999999,
+      "daytime_export_kwh": 3491.277,
+      "export_kwh": 3529.2990000000004,
+      "export_to_import_ratio": 1.5710047101666207,
+      "import_kwh": 2246.523499999999,
       "largest_export_hour": {
-        "export_kwh": 661.1130000000003,
+        "export_kwh": 663.1820000000002,
         "hour": 12,
-        "import_kwh": 20.895999999999997,
+        "import_kwh": 21.005,
         "label": "12 PM",
-        "net_export_kwh": 640.2170000000003
+        "net_export_kwh": 642.1770000000002
       },
       "largest_import_hour": {
         "export_kwh": 0.09400000000000001,
         "hour": 19,
-        "import_kwh": 215.493,
+        "import_kwh": 216.881,
         "label": "7 PM",
-        "net_export_kwh": -215.399
+        "net_export_kwh": -216.787
       },
-      "net_export_kwh": 1299.1795000000016,
-      "overnight_import_kwh": 1687.5519999999997
+      "net_export_kwh": 1282.7755000000016,
+      "overnight_import_kwh": 1698.626
     }
   },
   "sample_entries": [
@@ -3300,9 +3309,21 @@ window.SOLAR_BOOTSTRAP = {
         "end_of_day_meter_kwh": 6449.603,
         "entry_date": "2026-11-30",
         "production_kwh": 11.593
+      },
+      "2026-12-01": {
+        "available": true,
+        "end_of_day_meter_kwh": 6471.698,
+        "entry_date": "2026-12-01",
+        "production_kwh": 22.095
+      },
+      "2026-12-02": {
+        "available": true,
+        "end_of_day_meter_kwh": 6493.362,
+        "entry_date": "2026-12-02",
+        "production_kwh": 21.664
       }
     },
-    "latest_available_date": "2026-11-30",
+    "latest_available_date": "2026-12-02",
     "rows": [
       {
         "available": false,
@@ -4175,27 +4196,39 @@ window.SOLAR_BOOTSTRAP = {
         "production_kwh": 11.593
       },
       {
+        "available": true,
+        "end_of_day_meter_kwh": 6471.698,
+        "entry_date": "2026-12-01",
+        "production_kwh": 22.095
+      },
+      {
+        "available": true,
+        "end_of_day_meter_kwh": 6493.362,
+        "entry_date": "2026-12-02",
+        "production_kwh": 21.664
+      },
+      {
         "available": false,
         "end_of_day_meter_kwh": 0.0,
-        "entry_date": "2026-12-01",
+        "entry_date": "2026-12-03",
         "production_kwh": 0.0
       },
       {
         "available": false,
         "end_of_day_meter_kwh": 0.0,
-        "entry_date": "2026-12-02",
+        "entry_date": "2026-12-04",
         "production_kwh": 0.0
       }
     ]
   },
   "sync_activity_snapshot": {
-    "completed_at": "2026-12-02T06:36:59-05:00",
+    "completed_at": "2026-12-04T06:33:55-05:00",
     "lines": [
       "NYSEG CSV download completed and the daily readings were processed.",
-      "Firebase M01/M02 update: 1 record saved.",
-      "Sunrun portal meter history updated: 122 daily records.",
+      "Firebase M01/M02 update: 36 records saved.",
+      "Sunrun portal meter history updated: 123 daily records.",
       "Notification email sent.",
-      "SunRun download (2026-11-30): Success."
+      "SunRun download (2026-12-02): Success."
     ],
     "process": "Published NYSEG and SunRun sync snapshot",
     "status": "success"
