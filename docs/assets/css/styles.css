@@ -4345,3 +4345,26 @@ html:not([data-theme="light"]) .nyseg-file-table tbody tr.nyseg-row-selected > *
 html:not([data-theme="light"]) .nyseg-file-table tbody tr.nyseg-temporary-row:not(.nyseg-row-selected) > * { background: #3d2b5b !important; color: #fbf5ff !important; }
 html:not([data-theme="light"]) .nyseg-file-table .nyseg-weather-condition,
 html:not([data-theme="light"]) .nyseg-file-table td small { color: inherit !important; }
+
+/* 20261215 full-page image rails */
+/* Keep the residential and utility imagery beside the complete NYSEG page. */
+body[data-page="nyseg-usage-file"] main > .container { max-width: 100%; padding-left: 14px; padding-right: 14px; }
+.nyseg-page-visual-shell { display: grid; grid-template-columns: minmax(220px, 1fr) minmax(0, 1080px) minmax(220px, 1fr); gap: 12px; align-items: stretch; }
+.nyseg-page-main-content { min-width: 0; grid-column: 2; grid-row: 1; }
+.nyseg-page-main-content > .nyseg-file-header { min-width: 0; }
+.nyseg-page-side-panel { min-width: 0; grid-row: 1; }
+.nyseg-page-side-panel[aria-label="Residential solar image"] { grid-column: 1; }
+.nyseg-page-side-panel[aria-label="Solar farm image"] { grid-column: 3; }
+.nyseg-page-side-panel .dashboard-side-frame { position: sticky; top: 14px; height: calc(100vh - 28px); min-height: 460px; border-radius: 26px; }
+@media (max-width: 1550px) {
+  .nyseg-page-visual-shell { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .nyseg-page-main-content { grid-column: 1 / -1; grid-row: 2; }
+  .nyseg-page-side-panel { grid-row: 1; }
+  .nyseg-page-side-panel[aria-label="Residential solar image"] { grid-column: 1; }
+  .nyseg-page-side-panel[aria-label="Solar farm image"] { grid-column: 2; }
+  .nyseg-page-side-panel .dashboard-side-frame { position: relative; top: auto; height: 180px; min-height: 0; }
+  .nyseg-page-side-panel .dashboard-side-overlay { display: none; }
+}
+@media (max-width: 600px) {
+  .nyseg-page-side-panel .dashboard-side-frame { height: 115px; border-radius: 14px; }
+}
