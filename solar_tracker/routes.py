@@ -884,6 +884,23 @@ def daily_peak_sun_elevation(day: str) -> float:
                for minute in range(0, 24 * 60, 5))
 
 
+def yorktown_daylight_minutes(day: str) -> int:
+    """Minutes between local sunrise and sunset, including solar refraction."""
+    local_day = date.fromisoformat(day)
+    local_start = datetime.combine(local_day, datetime.min.time(), YORKTOWN_TIMEZONE)
+    horizon = -0.833  # Solar disc and atmospheric refraction at sunrise/sunset.
+    crossings = []
+    previous_minute = 0
+    previous_height = yorktown_sun_elevation(local_start) - horizon
+    for minute in range(5, 24 * 60 + 1, 5):
+        height = yorktown_sun_elevation(local_start + timedelta(minutes=minute)) - horizon
+        if (previous_height <= 0 < height) or (previous_height >= 0 > height):
+            fraction = -previous_height / (height - previous_height)
+            crossings.append(previous_minute + 5 * fraction)
+        previous_minute, previous_height = minute, height
+    return round(crossings[-1] - crossings[0]) if len(crossings) == 2 else 0
+
+
 @main_blueprint.route("/nyseg-usage-file")
 @main_blueprint.route("/nyseg-usage-file/daily")
 def nyseg_usage_file():
@@ -906,6 +923,7 @@ def nyseg_usage_file():
     for day, peak in forecast_irradiance.items():
         irradiance_by_date.setdefault(day, peak)
     peak_angle_by_date = {}
+    daylight_by_date = {}
     weather_by_date = {
         entry.entry_date.isoformat(): {
             "condition": str(entry.weather or "Unknown").strip(),
@@ -950,6 +968,9 @@ def nyseg_usage_file():
         if existing["low_f"] is None:
             existing["low_f"] = details["low_f"]
     for row in [*interval_file.get("daily_rows", []), *interval_file.get("rows", [])]:
+        if row["Date"] not in daylight_by_date:
+            daylight_by_date[row["Date"]] = yorktown_daylight_minutes(row["Date"])
+        row["daylight_minutes"] = daylight_by_date[row["Date"]]
         row["sunrun_power_kwh"] = sunrun_by_date.get(row["Date"], {}).get("production_kwh")
         row["daily_irradiance_wm2"] = irradiance_by_date.get(row["Date"])
         row["daily_irradiance_source"] = "Open-Meteo historical forecast hourly data" if row["Date"] in forecast_irradiance else "Saved Daily Entry or historical archive" if row["daily_irradiance_wm2"] is not None else "Unavailable"
