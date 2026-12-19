@@ -3590,9 +3590,15 @@ window.SOLAR_BOOTSTRAP = {
         "end_of_day_meter_kwh": 6717.585,
         "entry_date": "2026-12-16",
         "production_kwh": 7.002
+      },
+      "2026-12-17": {
+        "available": true,
+        "end_of_day_meter_kwh": 6737.241,
+        "entry_date": "2026-12-17",
+        "production_kwh": 19.656
       }
     },
-    "latest_available_date": "2026-12-16",
+    "latest_available_date": "2026-12-17",
     "rows": [
       {
         "available": false,
@@ -4561,27 +4567,33 @@ window.SOLAR_BOOTSTRAP = {
         "production_kwh": 7.002
       },
       {
-        "available": false,
-        "end_of_day_meter_kwh": 0.0,
+        "available": true,
+        "end_of_day_meter_kwh": 6737.241,
         "entry_date": "2026-12-17",
-        "production_kwh": 0.0
+        "production_kwh": 19.656
       },
       {
         "available": false,
         "end_of_day_meter_kwh": 0.0,
         "entry_date": "2026-12-18",
         "production_kwh": 0.0
+      },
+      {
+        "available": false,
+        "end_of_day_meter_kwh": 0.0,
+        "entry_date": "2026-12-19",
+        "production_kwh": 0.0
       }
     ]
   },
   "sync_activity_snapshot": {
-    "completed_at": "2026-12-18T06:33:57-05:00",
+    "completed_at": "2026-12-19T06:34:11-05:00",
     "lines": [
       "NYSEG CSV download completed and the daily readings were processed.",
-      "Firebase M01/M02 update: 1 record saved.",
+      "Firebase M01/M02 update: 0 records saved.",
       "Sunrun portal meter history updated: 138 daily records.",
       "Notification email was not sent.",
-      "SunRun download (2026-12-16): Success."
+      "SunRun download (2026-12-17): Success."
     ],
     "process": "Published NYSEG and SunRun sync snapshot",
     "status": "success"
